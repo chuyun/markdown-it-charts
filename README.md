@@ -1,3 +1,5 @@
+
+
 English | [简体中文](./README.zh-CN.md)
 
 
@@ -292,7 +294,7 @@ md.render(`\`\`\`c3
 
 **node.js**
 
-> token.info is **c3**
+> token.info is **taucharts**
 
 > unique id is required
 
